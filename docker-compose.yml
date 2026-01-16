@@ -1,0 +1,19 @@
+services:
+  backend:
+    build: ./backend
+    container_name: casebeacon-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - GEMINI_MODEL=${GEMINI_MODEL}
+      - CORS_ORIGIN=${CORS_ORIGIN}
+
+  frontend:
+    build: ./frontend
+    container_name: casebeacon-frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
