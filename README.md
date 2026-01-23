@@ -5,6 +5,7 @@ CaseBeacon is a no-login, privacy-first immigration clarity tool.
 - Paste any text you’re comfortable sharing
 - Get a plain-language overview + next steps
 - Ask questions via a grounded chatbot (answers only from your pasted text + built-in info)
+LIVE: [https://casebeacon.netlify.app/]
 
 ## Docker (recommended)
 
